@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&H - متجر ملابس رجالية وشبابية</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #333; color: white; text-align: center; padding: 20px; }
+        nav { background-color: #444; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .products { display: flex; flex-wrap: wrap; justify-content: center; padding: 20px; }
+        .product { background: white; margin: 10px; padding: 15px; border: 1px solid #ddd; width: 250px; text-align: center; }
+        .product img { width: 100%; height: 200px; object-fit: cover; }
+        button { background-color: #28a745; color: white; border: none; padding: 10px; cursor: pointer; }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>M&H</h1>
+        <p>متجر ملابس رجالية وشبابية عصرية وأنيقة</p>
+    </header>
+    
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#products">المنتجات</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+    
+    <section id="products" class="products">
+        <div class="product">
+            <img src="https://via.placeholder.com/250x200?text=قميص+رياضي" alt="قميص رياضي">
+            <h3>قميص رياضي</h3>
+            <p>قميص مريح للرياضة، سعر: 150 جنيه</p>
+            <button onclick="addToCart('قميص رياضي')">أضف إلى السلة</button>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/250x200?text=بنطال+جينز" alt="بنطال جينز">
+            <h3>بنطال جينز</h3>
+            <p>بنطال عصري للشباب، سعر: 200 جنيه</p>
+            <button onclick="addToCart('بنطال جينز')">أضف إلى السلة</button>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/250x200?text=جاكيت+شتوي" alt="جاكيت شتوي">
+            <h3>جاكيت شتوي</h3>
+            <p>جاكيت دافئ للشتاء، سعر: 300 جنيه</p>
+            <button onclick="addToCart('جاكيت شتوي')">أضف إلى السلة</button>
+        </div>
+    </section>
+    
+    <footer>
+        <p>© 2023 M&H. جميع الحقوق محفوظة. | اتصل بنا: info@mhstore.com</p>
+    </footer>
+    
+    <script>
+        function addToCart(product) {
+            alert('تم إضافة ' + product + ' إلى السلة!');
+            // هنا يمكن إضافة كود لإدارة السلة الحقيقية
+        }
+    </script>
+</body>
+</html>
